@@ -1,0 +1,2998 @@
+/* ===========================
+        GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:linear-gradient(
+180deg,
+#eef9ff 0%,
+#f7fcff 25%,
+#fffdf5 70%,
+#fff6fb 100%
+);
+
+overflow-x:hidden;
+
+color:#224d9b;
+
+}
+
+
+/* ===========================
+        SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#76b7ff;
+
+border-radius:30px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:white;
+
+}
+
+
+/* ===========================
+        CURSOR
+=========================== */
+
+#cursor{
+
+position:fixed;
+
+width:20px;
+
+height:20px;
+
+border-radius:50%;
+
+background:#79bfff;
+
+pointer-events:none;
+
+z-index:9999;
+
+mix-blend-mode:multiply;
+
+transition:.15s;
+
+opacity:.7;
+
+}
+
+
+/* ===========================
+        BACKGROUND
+=========================== */
+
+.background{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+overflow:hidden;
+
+z-index:-10;
+
+}
+
+.background span{
+
+position:absolute;
+
+display:block;
+
+border-radius:50%;
+
+filter:blur(80px);
+
+animation:float 18s infinite alternate;
+
+}
+
+.background span:nth-child(1){
+
+width:300px;
+
+height:300px;
+
+background:#bce5ff;
+
+left:-80px;
+
+top:-100px;
+
+}
+
+.background span:nth-child(2){
+
+width:250px;
+
+height:250px;
+
+background:#ffe1f1;
+
+right:5%;
+
+top:20%;
+
+}
+
+.background span:nth-child(3){
+
+width:300px;
+
+height:300px;
+
+background:#fff0ba;
+
+bottom:-100px;
+
+left:20%;
+
+}
+
+.background span:nth-child(4){
+
+width:260px;
+
+height:260px;
+
+background:#d9f3ff;
+
+right:-80px;
+
+bottom:10%;
+
+}
+
+.background span:nth-child(5){
+
+width:180px;
+
+height:180px;
+
+background:#d5e8ff;
+
+top:55%;
+
+left:45%;
+
+}
+
+
+/* ===========================
+        NAVBAR
+=========================== */
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+padding:25px 8%;
+
+z-index:999;
+
+backdrop-filter:blur(20px);
+
+}
+
+.navbar{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+.logo{
+
+font-size:30px;
+
+font-weight:700;
+
+color:#1c4d97;
+
+letter-spacing:1px;
+
+}
+
+.navbar ul{
+
+display:flex;
+
+gap:35px;
+
+list-style:none;
+
+}
+
+.navbar a{
+
+text-decoration:none;
+
+font-weight:500;
+
+color:#2956a4;
+
+transition:.3s;
+
+}
+
+.navbar a:hover{
+
+color:#6ab7ff;
+
+}
+
+
+/* ===========================
+        HERO
+=========================== */
+
+.hero{
+
+width:100%;
+
+min-height:100vh;
+
+padding:120px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+gap:50px;
+
+}
+
+.hero-left{
+
+width:55%;
+
+animation:fadeLeft 1s;
+
+}
+
+.hello{
+
+font-size:18px;
+
+letter-spacing:5px;
+
+margin-bottom:15px;
+
+}
+
+.hero-left h1{
+
+font-size:75px;
+
+line-height:80px;
+
+margin-bottom:10px;
+
+}
+
+.hero-left h1 span{
+
+color:#3d79ff;
+
+}
+
+.hero-left h2{
+
+font-size:28px;
+
+font-weight:500;
+
+margin-bottom:15px;
+
+}
+
+.typing{
+
+font-size:24px;
+
+font-weight:600;
+
+color:#ff6cb5;
+
+margin-bottom:25px;
+
+}
+
+.intro{
+
+line-height:32px;
+
+font-size:18px;
+
+color:#4f6d95;
+
+max-width:650px;
+
+}
+
+.hero-btn{
+
+display:flex;
+
+gap:20px;
+
+margin-top:40px;
+
+}
+
+.btn1{
+
+padding:15px 35px;
+
+background:#2d72ff;
+
+color:white;
+
+border-radius:40px;
+
+text-decoration:none;
+
+box-shadow:0 15px 40px rgba(45,114,255,.25);
+
+transition:.35s;
+
+}
+
+.btn1:hover{
+
+transform:translateY(-8px);
+
+}
+
+.btn2{
+
+padding:15px 35px;
+
+border:2px solid #2d72ff;
+
+color:#2d72ff;
+
+border-radius:40px;
+
+text-decoration:none;
+
+transition:.35s;
+
+}
+
+.btn2:hover{
+
+background:#2d72ff;
+
+color:white;
+
+}
+
+
+/* ===========================
+        HERO IMAGE
+=========================== */
+
+.hero-right{
+
+width:40%;
+
+display:flex;
+
+justify-content:center;
+
+position:relative;
+
+animation:fadeRight 1s;
+
+}
+
+.circle{
+
+position:absolute;
+
+width:420px;
+
+height:420px;
+
+border-radius:50%;
+
+background:linear-gradient(
+135deg,
+#d8efff,
+#ffdcec
+);
+
+filter:blur(20px);
+
+animation:rotate 12s linear infinite;
+
+}
+
+.hero-right img{
+
+width:360px;
+
+position:relative;
+
+border-radius:30px;
+
+z-index:10;
+
+box-shadow:0 40px 80px rgba(40,70,130,.18);
+
+transition:.4s;
+
+}
+
+.hero-right img:hover{
+
+transform:translateY(-15px) rotate(-2deg);
+
+}
+/* ===========================
+        SECTION TITLE
+=========================== */
+
+.title{
+
+text-align:center;
+
+font-size:45px;
+
+margin:80px 0 40px;
+
+font-weight:700;
+
+color:#1f4c8f;
+
+position:relative;
+
+}
+
+.title::after{
+
+content:'';
+
+width:80px;
+
+height:5px;
+
+background:#6ab7ff;
+
+position:absolute;
+
+left:50%;
+
+transform:translateX(-50%);
+
+bottom:-15px;
+
+border-radius:20px;
+
+}
+
+
+/* ===========================
+        ABOUT
+=========================== */
+
+.about{
+
+padding:80px 8%;
+
+}
+
+.about-container{
+
+display:flex;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.about-img img{
+
+width:380px;
+
+border-radius:25px;
+
+box-shadow:0 30px 70px rgba(0,0,0,0.1);
+
+transition:.4s;
+
+}
+
+.about-img img:hover{
+
+transform:scale(1.05) rotate(-1deg);
+
+}
+
+.about-text h2{
+
+font-size:35px;
+
+margin-bottom:10px;
+
+}
+
+.about-text h3{
+
+color:#4f7fd6;
+
+margin-bottom:20px;
+
+}
+
+.about-text p{
+
+line-height:30px;
+
+margin-bottom:20px;
+
+color:#4d6585;
+
+}
+
+
+/* ===========================
+        INFO BOX
+=========================== */
+
+.info{
+
+display:flex;
+
+gap:20px;
+
+margin-top:20px;
+
+}
+
+.info div{
+
+background:white;
+
+padding:20px;
+
+border-radius:15px;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.05);
+
+flex:1;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+.info div:hover{
+
+transform:translateY(-8px);
+
+}
+
+
+/* ===========================
+        SKILLS
+=========================== */
+
+.skill-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+padding:0 8% 80px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,0.7);
+
+backdrop-filter:blur(10px);
+
+padding:30px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.05);
+
+transition:.4s;
+
+}
+
+.card i{
+
+font-size:40px;
+
+color:#3a7bff;
+
+margin-bottom:15px;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px) scale(1.02);
+
+box-shadow:0 30px 60px rgba(0,0,0,0.1);
+
+}
+
+
+/* ===========================
+        PROJECTS
+=========================== */
+
+.project-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:30px;
+
+padding:0 8% 80px;
+
+}
+
+.project-card{
+
+position:relative;
+
+height:420px;
+
+border-radius:28px;
+
+overflow:hidden;
+
+cursor:pointer;
+
+transition:.5s;
+
+box-shadow:0 18px 40px rgba(0,0,0,.18);
+
+}
+
+.project-card img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+transition:.6s;
+
+}
+
+.project-card:hover img{
+
+transform:scale(1.12);
+
+}
+
+.project-card::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:linear-gradient(
+
+to top,
+
+rgba(0,0,0,.82),
+
+rgba(0,0,0,.1)
+
+);
+
+}
+
+.project-content{
+
+position:absolute;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+padding:28px;
+
+color:white;
+
+z-index:5;
+
+}
+
+.project-content h2{
+
+font-size:28px;
+
+margin-bottom:12px;
+
+}
+
+.project-content p{
+
+opacity:.9;
+
+line-height:1.7;
+
+}
+
+.project-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+
+/* ===========================
+        TECH TAGS
+=========================== */
+
+.tech{
+
+margin-top:10px;
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:10px;
+
+}
+
+.tech span{
+
+background:#f1f6ff;
+
+padding:5px 10px;
+
+border-radius:15px;
+
+font-size:12px;
+
+color:#3a6fd8;
+
+}
+
+
+/* ===========================
+        BUTTON
+=========================== */
+
+.project-card button{
+
+margin-top:15px;
+
+padding:10px 20px;
+
+border:none;
+
+background:#2d72ff;
+
+color:white;
+
+border-radius:30px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.project-card button:hover{
+
+background:#1f4c8f;
+
+}
+
+
+/* ===========================
+        SOFT SKILLS
+=========================== */
+
+/* ==========================================
+   PREMIUM SOFT SKILLS LAYOUT
+   ========================================== */
+.soft-skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    padding: 20px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.soft-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px 24px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.soft-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(34, 77, 155, 0.06);
+    border-color: rgba(34, 77, 155, 0.1);
+}
+
+.soft-icon {
+    width: 55px;
+    height: 55px;
+    background: rgba(118, 183, 255, 0.1);
+    color: #224d9b; /* ใช้โทนน้ำเงินหลักของเว็บคุณ */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin: 0 auto 16px;
+    transition: 0.3s;
+}
+
+.soft-card:hover .soft-icon {
+    background: #224d9b;
+    color: #ffffff;
+}
+
+.soft-card h3 {
+    font-size: 1.15rem;
+    color: #224d9b;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.soft-card p {
+    font-size: 0.92rem;
+    color: #555555;
+    line-height: 1.6;
+    text-align: justify;
+    text-justify: inter-word;
+}
+/* ===========================
+        CONTACT
+=========================== */
+
+.contact{
+
+padding:80px 8%;
+
+background:linear-gradient(180deg,#f7fbff,#ffffff);
+
+}
+
+.contact-box{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:20px;
+
+}
+
+.contact-box div{
+
+background:white;
+
+padding:20px;
+
+border-radius:15px;
+
+text-align:center;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.05);
+
+transition:.3s;
+
+}
+
+.contact-box div:hover{
+
+transform:translateY(-8px);
+
+}
+
+
+/* ===========================
+        FOOTER
+=========================== */
+
+footer{
+
+text-align:center;
+
+padding:20px;
+
+color:#4d6b8a;
+
+}
+
+
+/* ===========================
+        ANIMATION
+=========================== */
+
+@keyframes fadeLeft{
+
+from{opacity:0;transform:translateX(-50px);}
+
+to{opacity:1;transform:translateX(0);}
+
+}
+
+@keyframes fadeRight{
+
+from{opacity:0;transform:translateX(50px);}
+
+to{opacity:1;transform:translateX(0);}
+
+}
+
+@keyframes float{
+
+0%{transform:translateY(0px);}
+
+100%{transform:translateY(-40px);}
+
+}
+
+@keyframes rotate{
+
+from{transform:rotate(0deg);}
+
+to{transform:rotate(360deg);}
+
+}
+/* MODAL */
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.modal-content{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    width:400px;
+    max-width:90%;
+}
+
+.close{
+    float:right;
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* ===========================
+        HERO INTRO BOX + BTN3
+=========================== */
+
+.intro-box-styled{
+
+background:rgba(255,255,255,0.55);
+
+backdrop-filter:blur(8px);
+
+border-radius:20px;
+
+padding:25px 30px;
+
+margin:20px 0 10px;
+
+box-shadow:0 20px 45px rgba(45,114,255,0.08);
+
+border:1px solid rgba(255,255,255,0.6);
+
+}
+
+.hero-btn a{
+
+font-weight:600;
+
+font-size:15px;
+
+display:inline-flex;
+
+align-items:center;
+
+gap:8px;
+
+}
+
+.btn3{
+
+padding:15px 35px;
+
+background:linear-gradient(135deg,#ff8fc7,#ff6cb5);
+
+color:white;
+
+border-radius:40px;
+
+text-decoration:none;
+
+box-shadow:0 15px 40px rgba(255,108,181,.3);
+
+transition:.35s;
+
+}
+
+.btn3:hover{
+
+transform:translateY(-8px);
+
+}
+
+
+/* ===========================
+        ABOUT INFO BOXES
+=========================== */
+
+.info .box{
+
+background:white;
+
+padding:20px;
+
+border-radius:15px;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.05);
+
+flex:1;
+
+text-align:center;
+
+transition:.3s;
+
+border-top:4px solid #a8d4ff;
+
+}
+
+.info .box:hover{
+
+transform:translateY(-8px);
+
+}
+
+.info .box:nth-child(2){
+
+border-top-color:#ffc2de;
+
+}
+
+.info .box:nth-child(3){
+
+border-top-color:#ffe29a;
+
+}
+
+.info .box h4{
+
+font-size:13px;
+
+letter-spacing:1px;
+
+text-transform:uppercase;
+
+color:#6f8bbd;
+
+margin-bottom:8px;
+
+}
+
+.info .box p{
+
+font-size:17px;
+
+font-weight:600;
+
+color:#1f4c8f;
+
+margin:0;
+
+}
+
+
+/* ===========================
+        GPA BOX (TRANSCRIPT LINK)
+=========================== */
+
+.single-line-gpa{
+
+margin-top:20px;
+
+}
+
+.gpa-box-link{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+text-decoration:none;
+
+border-top:4px solid #79bfff;
+
+background:linear-gradient(135deg,#eaf5ff,#ffffff);
+
+flex-wrap:wrap;
+
+gap:10px;
+
+}
+
+.gpa-box-link h4{
+
+margin-bottom:0;
+
+}
+
+.gpa-box-link p{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+font-size:20px;
+
+font-weight:700;
+
+}
+
+.transcript-tag{
+
+font-size:12px;
+
+font-weight:500;
+
+background:#2d72ff;
+
+color:white;
+
+padding:6px 14px;
+
+border-radius:20px;
+
+display:inline-flex;
+
+align-items:center;
+
+gap:6px;
+
+transition:.3s;
+
+}
+
+.gpa-box-link:hover .transcript-tag{
+
+background:#1f4c8f;
+
+transform:scale(1.05);
+
+}
+
+
+/* ===========================
+        EDUCATION TIMELINE
+=========================== */
+
+.edu{
+
+margin-top:30px;
+
+background:rgba(255,255,255,0.6);
+
+padding:25px;
+
+border-radius:18px;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.04);
+
+}
+
+.edu > p{
+
+font-weight:600;
+
+color:#1f4c8f;
+
+margin-bottom:15px;
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+}
+
+.edu ul{
+
+list-style:none;
+
+}
+
+.edu li{
+
+position:relative;
+
+padding-left:22px;
+
+margin-bottom:12px;
+
+line-height:24px;
+
+color:#4d6585;
+
+}
+
+.edu li::before{
+
+content:'';
+
+position:absolute;
+
+left:0;
+
+top:8px;
+
+width:8px;
+
+height:8px;
+
+border-radius:50%;
+
+background:#6ab7ff;
+
+}
+
+.edu li strong{
+
+color:#1f4c8f;
+
+}
+
+
+/* ===========================
+        SKILLS (CIRCLES)
+=========================== */
+
+.skill-circle-container{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+padding:0 8% 80px;
+
+}
+
+.skill-circle{
+
+width:110px;
+
+height:110px;
+
+border-radius:50%;
+
+background:linear-gradient(135deg,#eaf5ff,#ffffff);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+text-align:center;
+
+box-shadow:0 20px 40px rgba(45,114,255,0.08);
+
+font-weight:600;
+
+font-size:14px;
+
+color:#1f4c8f;
+
+transition:.35s;
+
+border:2px solid #dceeff;
+
+}
+
+.skill-circle:hover{
+
+transform:translateY(-8px) scale(1.05);
+
+background:linear-gradient(135deg,#2d72ff,#6ab7ff);
+
+color:white;
+
+border-color:transparent;
+
+}
+
+
+/* ===========================
+        SOFT SKILLS ICON
+=========================== */
+
+.soft-icon{
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+background:linear-gradient(135deg,#eaf5ff,#ffffff);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+margin:0 auto 15px;
+
+box-shadow:0 10px 25px rgba(45,114,255,0.12);
+
+}
+
+.soft-card h3{
+
+color:#1f4c8f;
+
+margin-bottom:10px;
+
+font-size:17px;
+
+}
+
+.soft-card p{
+
+color:#5b6f8c;
+
+font-size:14px;
+
+line-height:22px;
+
+}
+
+
+/* ===========================
+        CONTACT SECTION
+=========================== */
+
+.contact-section{
+
+padding:100px 8%;
+
+text-align:center;
+
+}
+
+.contact-section h2{
+
+font-size:38px;
+
+color:#1f4c8f;
+
+margin-bottom:15px;
+
+}
+
+.contact-section p{
+
+color:#5b6f8c;
+
+margin-bottom:35px;
+
+}
+
+.contact-icons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.social-btn{
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+color:white;
+
+font-size:20px;
+
+text-decoration:none;
+
+box-shadow:0 15px 30px rgba(0,0,0,0.1);
+
+transition:.35s;
+
+}
+
+.social-btn:hover{
+
+transform:translateY(-8px) scale(1.08);
+
+}
+
+.social-btn.fb{ background:#1877f2; }
+
+.social-btn.ig{ background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af); }
+
+.social-btn.tt{ background:#000; }
+
+.social-btn.em{ background:#ff6cb5; }
+
+.social-btn.ph{ background:#2d72ff; }
+
+
+/* ===========================
+        SCROLL REVEAL STATE
+=========================== */
+
+.project-card,
+.card,
+.soft-card,
+.about-container{
+
+opacity:0;
+
+transform:translateY(40px);
+
+transition:opacity .8s ease, transform .8s ease;
+
+}
+
+.project-card.show,
+.card.show,
+.soft-card.show,
+.about-container.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+/* ===========================
+        PROJECT MODAL CONTENT
+=========================== */
+
+.modal-content{
+
+max-height:85vh;
+
+overflow-y:auto;
+
+text-align:left;
+
+}
+
+.modal-body-inner img{
+
+width:100%;
+
+max-height:260px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+margin-bottom:18px;
+
+}
+
+.modal-body-inner .modal-tag{
+
+display:inline-block;
+
+background:#e7f3ff;
+
+color:#2d72ff;
+
+padding:5px 14px;
+
+border-radius:20px;
+
+font-size:12px;
+
+margin-bottom:12px;
+
+}
+
+.modal-body-inner h2{
+
+color:#1f4c8f;
+
+margin-bottom:12px;
+
+font-size:24px;
+
+}
+
+.modal-body-inner p{
+
+color:#4d6585;
+
+line-height:26px;
+
+white-space:pre-line;
+
+margin-bottom:15px;
+
+font-size:15px;
+
+}
+
+.modal-btn-group{
+
+display:flex;
+
+gap:12px;
+
+flex-wrap:wrap;
+
+margin-top:5px;
+
+}
+
+.modal-btn{
+
+padding:10px 20px;
+
+border-radius:30px;
+
+background:#2d72ff;
+
+color:white;
+
+text-decoration:none;
+
+font-size:14px;
+
+font-weight:500;
+
+transition:.3s;
+
+display:inline-flex;
+
+align-items:center;
+
+gap:6px;
+
+border:2px solid #2d72ff;
+
+cursor:pointer;
+
+}
+
+.modal-btn:hover{
+
+background:#1f4c8f;
+
+border-color:#1f4c8f;
+
+}
+
+.modal-btn.outline{
+
+background:white;
+
+color:#2d72ff;
+
+}
+
+.modal-btn.outline:hover{
+
+background:#2d72ff;
+
+color:white;
+
+}
+
+.qr-popup-box{
+
+text-align:center;
+
+margin-top:15px;
+
+padding:20px;
+
+background:#f7fbff;
+
+border-radius:15px;
+
+}
+
+.qr-popup-box img{
+
+width:180px;
+
+height:180px;
+
+margin:0 auto 10px;
+
+border-radius:10px;
+
+display:block;
+
+}
+
+
+/* ===========================
+        RESPONSIVE
+=========================== */
+
+@media (max-width:1024px){
+
+.hero{ padding:120px 6% 60px; }
+
+.hero-left h1{ font-size:60px; line-height:66px; }
+
+.about-container{ gap:35px; }
+
+.about-img img{ width:300px; }
+
+}
+
+@media (max-width:900px){
+
+.hero{ flex-direction:column; text-align:center; padding-top:140px; }
+
+.hero-left{ width:100%; }
+
+.hero-btn{ justify-content:center; flex-wrap:wrap; }
+
+.hero-right{ width:100%; margin-top:40px; }
+
+.circle{ width:280px; height:280px; }
+
+.hero-right img{ width:260px; }
+
+.about-container{ flex-direction:column; text-align:center; }
+
+.about-img img{ width:260px; }
+
+.info{ flex-direction:column; }
+
+.gpa-box-link{ flex-direction:column; text-align:center; }
+
+}
+
+@media (max-width:768px){
+
+header{ padding:18px 5%; }
+
+.navbar{ flex-direction:column; gap:12px; }
+
+.navbar ul{ gap:14px; flex-wrap:wrap; justify-content:center; }
+
+.navbar a{ font-size:13px; }
+
+.logo{ font-size:22px; }
+
+.hero{ padding-top:150px; }
+
+.hero-left h1{ font-size:46px; line-height:52px; }
+
+.hero-left h2{ font-size:20px; }
+
+.intro{ font-size:15px; line-height:26px; }
+
+.title{ font-size:32px; margin:60px 0 30px; }
+
+.project-grid{ grid-template-columns:1fr; padding:0 6% 60px; }
+
+.skill-circle{ width:85px; height:85px; font-size:12px; }
+
+.skill-circle-container{ gap:15px; padding:0 6% 60px; }
+
+.soft-grid{ padding:0 6% 60px; }
+
+.soft-card{ padding:20px 25px; width:100%; }
+
+.contact-section{ padding:70px 6%; }
+
+.modal-content{ width:92%; padding:20px; }
+
+}
+
+@media (max-width:480px){
+
+.hero-left h1{ font-size:36px; line-height:42px; }
+
+.hero-btn{ flex-direction:column; align-items:stretch; }
+
+.btn1,.btn2,.btn3{ text-align:center; justify-content:center; }
+
+.info .box{ padding:15px; }
+
+.social-btn{ width:48px; height:48px; font-size:17px; }
+
+}
+/* ==========================================
+   PROJECTS SECTION (HORIZONTAL SLIDER)
+   ========================================== */
+.projects-section {
+    padding: 80px 10%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ตัวครอบแถวเลื่อน */
+.projects-slider-container {
+    width: 100%;
+    overflow-x: auto; /* เปิดให้เลื่อนซ้าย-ขวาได้ */
+    padding: 20px 5px 30px 5px;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* ซ่อนแถบเลื่อนน่าเกลียดในบราวเซอร์ต่าง ๆ แต่ยังเลื่อนได้ปกติ */
+.projects-slider-container::-webkit-scrollbar {
+    height: 6px; /* ให้แสดงขนาดเล็กมากดูสวยงาม */
+}
+.projects-slider-container::-webkit-scrollbar-thumb {
+    background: #76b7ff80;
+    border-radius: 10px;
+}
+.projects-slider-container::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* ตัวห่อหุ้มกล่อง - สั่งให้อยู่ในบรรทัดเดียวกันทั้งหมด */
+.projects-wrapper {
+    display: flex;
+    gap: 30px; /* ระยะห่างระหว่างกล่อง */
+    width: max-content; /* ขยายกว้างตามจำนวนกล่องจริง */
+}
+
+/* การตกแต่งกล่องการ์ดโปรเจกต์ */
+.project-card {
+    background: #ffffff;
+    border-radius: 20px;
+    width: 320px; /* ขนาดความกว้างคงที่เพื่อให้เรียงแถวสวยงาม */
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(118, 183, 255, 0.15);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    border: 1px solid #e2f1ff;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 40px rgba(34, 77, 155, 0.2);
+    border-color: #76b7ff;
+}
+
+.project-img {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background: #f0f8ff;
+}
+
+.project-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.project-card:hover .project-img img {
+    transform: scale(1.08);
+}
+
+.project-info {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.project-tag {
+    background: #eef7ff;
+    color: #224d9b;
+    padding: 5px 12px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+    width: fit-content;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.project-info h3 {
+    font-size: 19px;
+    color: #224d9b;
+    margin-bottom: 8px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.role-text {
+    font-size: 13px;
+    color: #4d6585;
+    margin-bottom: 12px;
+}
+
+.short-desc {
+    font-size: 13.5px;
+    color: #667c99;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.view-btn {
+    margin-top: auto;
+    background: none;
+    border: 2px solid #76b7ff;
+    color: #224d9b;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.project-card:hover .view-btn {
+    background: #224d9b;
+    border-color: #224d9b;
+    color: #ffffff;
+}
+
+/* ==========================================
+   MODAL POPUP STYLING (ข้อมูลเชิงลึกเมื่อกดคลิก)
+   ========================================== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(34, 77, 155, 0.4);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 850px;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.modal-content::-webkit-scrollbar {
+    width: 6px;
+}
+.modal-content::-webkit-scrollbar-thumb {
+    background: #76b7ff;
+    border-radius: 10px;
+}
+
+.close-btn {
+    position: absolute;
+    right: 25px;
+    top: 20px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #9cb1cc;
+    cursor: pointer;
+    transition: color 0.3s;
+    z-index: 10;
+}
+
+.close-btn:hover {
+    color: #ff5c5c;
+}
+
+/* การจัดเลย์เอาต์เนื้อหาภายในป็อปอัป */
+.modal-body-wrapper {
+    padding: 40px;
+}
+
+.modal-header-block {
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f0f7ff;
+    padding-bottom: 20px;
+}
+
+.modal-header-block h2 {
+    color: #224d9b;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.modal-meta-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.tech-tag {
+    background: #f0f4fa;
+    color: #4d6585;
+    font-size: 12px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.modal-section {
+    margin-bottom: 30px;
+}
+
+.modal-section h4 {
+    color: #224d9b;
+    font-size: 17px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.modal-section p {
+    color: #4d6585;
+    font-size: 14.5px;
+    line-height: 1.7;
+    text-indent: 20px;
+}
+
+/* จัดการแสดงผลกลุ่มรูปภาพเป็น Grid */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.grid-item {
+    background: #f7fcff;
+    border-radius: 12px;
+    padding: 8px;
+    border: 1px solid #eef7ff;
+    text-align: center;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+.grid-item span {
+    font-size: 11px;
+    color: #667c99;
+    display: block;
+}
+
+/* ส่วนของปุ่มกดเปิดลิงก์ภายนอก */
+.modal-action-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f7ff;
+}
+
+.action-btn {
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.action-btn.primary {
+    background: #224d9b;
+    color: #ffffff;
+    box-shadow: 0 5px 15px rgba(34, 77, 155, 0.3);
+}
+.action-btn.primary:hover {
+    background: #193b7a;
+    transform: translateY(-2px);
+}
+
+.action-btn.secondary {
+    background: #fff0f5;
+    color: #d63384;
+    border: 1px solid #ffd6e8;
+}
+.action-btn.secondary:hover {
+    background: #ffd6e8;
+    transform: translateY(-2px);
+}
+
+/* บล็อกแสดงคิวอาร์โค้ดสไตล์โมเดิร์น */
+#qr-container {
+    margin-top: 15px;
+}
+.qr-popup-box {
+    background: #f7fcff;
+    border: 2px dashed #76b7ff;
+    padding: 20px;
+    border-radius: 16px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    animation: fadeIn 0.4s ease;
+}
+.qr-popup-box img {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* แอนิเมชันเปิดใช้งาน */
+.animate-zoom { animation: zoomIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+@keyframes zoomIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ปรับหน้าตาให้เข้ากับมือถือ */
+@media (max-width: 768px) {
+    .projects-section { padding: 60px 5%; }
+    .modal-body-wrapper { padding: 25px 20px; }
+    .project-card { width: 280px; }
+}
+/* Color Palette */
+:root {
+    --navy: #1c3d5a;      /* น้ำเงินครามเข้ม */
+    --coffee: #6f4e37;    /* น้ำตาลกาแฟ */
+    --latte: #d7ccc8;     /* ครีมกาแฟอ่อน */
+    --accent: #b08968;    /* น้ำตาลทองสว่าง */
+    --bg-light: #fdfaf9;  /* ขาวนวล */
+}
+
+/* Project Grid 4 Columns */
+.project-grid-fixed {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* หาร 4 บรรทัดเดียว */
+    gap: 20px;
+    padding: 20px 8%;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--coffee);
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+/* Card Styling */
+.project-card-premium {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.project-card-premium:hover {
+    transform: translateY(-10px);
+    border-color: var(--navy);
+    box-shadow: 0 15px 35px rgba(28, 61, 90, 0.15);
+}
+
+.card-image {
+    height: 180px;
+    background: var(--latte);
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-card-premium:hover .card-image img {
+    transform: scale(1.1);
+}
+
+.card-body {
+    padding: 20px;
+    border-top: 4px solid var(--coffee);
+}
+
+.category-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-body h3 {
+    color: var(--navy);
+    margin: 8px 0;
+    font-size: 1.2rem;
+}
+
+.card-body p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+.card-footer {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--navy);
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+/* Modal Premium */
+.modal-premium {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(28, 61, 90, 0.85); /* พื้นหลังน้ำเงินโปร่งแสง */
+    backdrop-filter: blur(5px);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content-premium {
+    background: #fff;
+    width: 90%;
+    max-width: 1000px;
+    max-height: 88vh;
+    border-radius: 22px;
+    position: relative;
+    padding: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    --t-main: var(--navy);
+    --t-dark: var(--coffee);
+    --t-tint: #fdfaf7;
+}
+
+/* โปรเจกต์ 1: Event System — โทนสีเลือดหมู (คณะ) */
+.modal-content-premium.theme-event {
+    --t-main: #7a1224;
+    --t-dark: #3f0710;
+    --t-tint: #fbecec;
+}
+
+/* โปรเจกต์ 2: Smartket — โทนเขียวพาสเทล/สดใส (ห้ามเข้มมืด) */
+.modal-content-premium.theme-smartket {
+    --t-main: #3fae7d;
+    --t-dark: #2a8560;
+    --t-tint: #eafbf3;
+}
+
+/* โปรเจกต์ 3: Recruitment/SA — โทนเงิน/เทาพรีเมียม องค์กร */
+.modal-content-premium.theme-sa {
+    --t-main: #6b7684;
+    --t-dark: #3c4450;
+    --t-tint: #f1f3f5;
+}
+
+/* โปรเจกต์ 4: Chatbot — โทนฟ้าสดใส */
+.modal-content-premium.theme-chatbot {
+    --t-main: #10b6ee;
+    --t-dark: #0a7fa8;
+    --t-tint: #e7f9ff;
+}
+
+.modal-close {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    line-height: 1;
+    color: #fff;
+    cursor: pointer;
+    z-index: 20;
+    transition: 0.3s;
+}
+
+.modal-close:hover {
+    background: #fff;
+    color: var(--t-main, var(--navy));
+    transform: rotate(90deg);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .project-grid-fixed { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+    .project-grid-fixed { grid-template-columns: 1fr; }
+}
+
+/* ==========================================
+   MODAL HERO BAND (ธีมสีเฉพาะโปรเจกต์)
+   ========================================== */
+
+.modal-hero-band {
+    background: linear-gradient(135deg, var(--t-main), var(--t-dark));
+    padding: 50px 45px 35px;
+    border-radius: 22px 22px 0 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ลูกเล่นแต้มสี/ลวดลายจางๆ ให้ไม่แบนเกินไป */
+.modal-hero-band::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    right: -10%;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,255,255,0.16), transparent 70%);
+    pointer-events: none;
+}
+
+/* ดอกไม้/อุ้งเท้าตกแต่งสำหรับธีม Chatbot ให้ดูเป็นมิตร */
+.theme-chatbot .modal-hero-band::after {
+    content: '🐾';
+    position: absolute;
+    font-size: 5rem;
+    opacity: 0.15;
+    right: 20px;
+    bottom: -18px;
+    transform: rotate(-12deg);
+}
+
+.modal-hero-icon {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+    display: block;
+    animation: heroFadeUp 0.5s ease both;
+}
+
+.modal-title-premium {
+    color: #ffffff !important;
+    font-size: 2.1rem;
+    font-weight: 700;
+    margin: 5px 0 14px 0;
+    line-height: 1.3;
+    position: relative;
+    z-index: 1;
+    animation: heroFadeUp 0.5s ease both 0.08s;
+}
+.modal-tag-premium {
+    display: inline-block;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.18);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1.2px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    position: relative;
+    z-index: 1;
+    animation: heroFadeUp 0.5s ease both;
+}
+.modal-role-box-premium {
+    background: rgba(255, 255, 255, 0.14);
+    border-left: 4px solid rgba(255, 255, 255, 0.7);
+    padding: 12px 20px;
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 0;
+    font-weight: 500;
+    border-radius: 0 10px 10px 0;
+    position: relative;
+    z-index: 1;
+    animation: heroFadeUp 0.5s ease both 0.16s;
+}
+.modal-role-box-premium .role-title {
+    color: #ffe9b0;
+    font-weight: 700;
+}
+
+@keyframes heroFadeUp {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-body-content-inner {
+    padding: 35px 45px 50px;
+    background: linear-gradient(180deg, var(--t-tint) 0%, #ffffff 260px);
+}
+
+/* Quick facts row under hero */
+.quick-facts-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: -20px 0 30px;
+    position: relative;
+    z-index: 2;
+}
+.quick-fact-chip {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 14px 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border-top: 3px solid var(--t-main);
+}
+.quick-fact-chip .fact-icon {
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+    display: block;
+}
+.quick-fact-chip .fact-label {
+    font-size: 0.7rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+    margin-bottom: 2px;
+}
+.quick-fact-chip .fact-value {
+    font-size: 0.88rem;
+    color: #333;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+/* Objective & Scope — จัดเป็น Grid ซ้าย-ขวา */
+.objective-scope-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.objective-scope-grid .os-card {
+    background: #ffffff;
+    border-radius: 14px;
+    border-top: 4px solid var(--t-main);
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+.objective-scope-grid .os-card h5 {
+    color: var(--t-main);
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+.objective-scope-grid .os-card p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #555;
+    line-height: 1.65;
+}
+
+/* Tech stack tags */
+.tech-stack-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 32px;
+}
+.tech-stack-tags span {
+    background: var(--t-tint);
+    color: var(--t-dark);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* ==========================================
+   INTERIOR DESIGN STYLING FOR MODAL DETAILS
+   ========================================== */
+
+/* 1. สไตล์กรอบเกริ่นนำโปรเจกต์ (Executive Summary Box) */
+.premium-summary-box {
+    background: linear-gradient(135deg, var(--t-main) 0%, var(--t-dark) 100%);
+    color: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+.premium-summary-box h4 {
+    color: rgba(255, 255, 255, 0.85);
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    letter-spacing: 1.5px;
+}
+.premium-summary-box p {
+    margin: 0;
+    line-height: 1.7;
+    font-size: 0.95rem;
+    color: #f5f9fc;
+}
+
+/* 2. สไตล์กรอบหัวข้อเนื้อเรื่องทางด้านวิทยาการ */
+.premium-story-section h3 {
+    color: var(--t-main);
+    font-size: 1.35rem;
+    margin-top: 30px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid var(--t-tint);
+    padding-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.premium-story-section p {
+    color: #444444;
+    line-height: 1.8;
+    font-size: 0.98rem;
+    margin-bottom: 20px;
+}
+
+/* 3. คำอธิบายใต้รูปภาพประกอบ */
+.img-caption {
+    font-size: 0.82rem !important;
+    color: #555555 !important;
+    line-height: 1.5;
+    margin-top: 8px;
+    padding: 0 5px;
+    text-align: left;
+}
+
+/* 4. สไตล์กรอบการทำงานแบ่งเป็นส่วนๆ (Architecture Grid) */
+.premium-architecture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+.architecture-card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-top: 4px solid var(--t-main);
+    padding: 22px;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+.architecture-card h5 {
+    color: var(--t-dark);
+    font-size: 1.1rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.architecture-card p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ปุ่มแบบพรีเมียมภายใน Modal */
+.modal-btn-group-premium {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+.modal-btn-premium {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 28px;
+    background: var(--t-main);
+    color: #ffffff !important;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 2px solid var(--t-main);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.modal-btn-premium:hover {
+    background: var(--t-dark);
+    border-color: var(--t-dark);
+    transform: translateY(-2px);
+}
+.modal-btn-premium.outline {
+    background: transparent;
+    color: var(--t-main) !important;
+    border-color: var(--t-main);
+}
+.modal-btn-premium.outline:hover {
+    background: var(--t-main);
+    color: #ffffff !important;
+}
+
+/* กล่อง QR Code แบบแสดงตรงในหน้า (ไม่ต้องกดปุ่ม) — สำหรับโปรเจกต์ Chatbot */
+.qr-inline-card {
+    margin-top: 10px;
+    padding: 30px;
+    background: linear-gradient(160deg, #ffffff, var(--t-tint));
+    border: 2px dashed var(--t-main);
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.qr-inline-card::before {
+    content: '🐾';
+    position: absolute;
+    font-size: 3.5rem;
+    opacity: 0.08;
+    left: -10px;
+    top: -10px;
+    transform: rotate(-15deg);
+}
+.qr-inline-card::after {
+    content: '🐾';
+    position: absolute;
+    font-size: 3.5rem;
+    opacity: 0.08;
+    right: -10px;
+    bottom: -10px;
+    transform: rotate(20deg);
+}
+.qr-inline-card .qr-inline-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--t-dark);
+    margin-bottom: 4px;
+}
+.qr-inline-card .qr-inline-sub {
+    font-size: 0.85rem;
+    color: #6a7580;
+    margin-bottom: 18px;
+}
+.qr-inline-card img {
+    width: 190px;
+    height: 190px;
+    border-radius: 14px;
+    border: 6px solid #ffffff;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: 0.3s;
+    position: relative;
+    z-index: 1;
+}
+.qr-inline-card img:hover {
+    transform: scale(1.04);
+}
+.qr-inline-card .qr-inline-hint {
+    margin-top: 14px;
+    font-size: 0.78rem;
+    color: #8a97a3;
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .premium-architecture-grid { grid-template-columns: 1fr; }
+    .modal-btn-group-premium { flex-direction: column; }
+    .objective-scope-grid { grid-template-columns: 1fr; }
+    .quick-facts-row { grid-template-columns: 1fr; margin-top: 0; }
+    .modal-hero-band { padding: 45px 25px 30px; }
+    .modal-body-content-inner { padding: 25px 22px 40px; }
+    .modal-title-premium { font-size: 1.6rem; }
+}
+
+/* ==========================================
+   PROJECT CARD PREVIEW CONTENT (role + highlights)
+   ========================================== */
+
+.category-tag {
+    display: inline-block;
+    background: var(--latte);
+    color: var(--coffee);
+    padding: 5px 14px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+}
+
+.card-role {
+    font-size: 0.85rem;
+    color: #4a3b2f;
+    margin: 4px 0 10px;
+    line-height: 1.5;
+}
+
+.card-role strong {
+    color: var(--coffee);
+}
+
+.card-highlights {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 8px;
+}
+
+.card-highlights li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 6px;
+    font-size: 0.8rem;
+    color: #666;
+    line-height: 1.45;
+}
+
+.card-highlights li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.card-footer i {
+    transition: 0.3s;
+}
+
+.project-card-premium:hover .card-footer i {
+    transform: translate(3px, -3px);
+    color: var(--coffee);
+}
+
+/* ==========================================
+   MODAL GALLERY (premium coffee theme)
+   ========================================== */
+
+.premium-gallery-group-label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--t-main, var(--navy));
+    margin: 22px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.premium-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 0 0 25px;
+    align-items: start;
+}
+
+.premium-gallery.cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.premium-gallery.cols-1 {
+    grid-template-columns: 1fr;
+}
+
+/* กลุ่มภาพแนวตั้ง (แคปหน้าจอมือถือ) ใช้คอลัมน์แคบลงเพื่อให้เห็นภาพเต็มไม่ถูกบีบ */
+.premium-gallery.portrait {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    justify-items: center;
+}
+
+.premium-gallery-item {
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--t-tint, #fdfaf7);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 10px;
+    transition: 0.3s;
+    width: 100%;
+}
+
+.premium-gallery-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ห้ามบังคับยืด/หดภาพ — แสดงตามอัตราส่วนจริงของไฟล์เสมอ */
+.premium-gallery-item img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    margin: 0 auto;
+}
+
+.premium-gallery-item .img-caption {
+    padding: 10px 4px 2px;
+    margin-top: 0 !important;
+}
+
+/* ==========================================
+   CHAT BUBBLE DEMO (chatbot project)
+   ========================================== */
+
+.premium-chat {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 12px 0 28px;
+}
+
+.premium-chat .bubble {
+    max-width: 80%;
+    padding: 12px 18px;
+    border-radius: 18px;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.premium-chat .bubble.user {
+    align-self: flex-end;
+    background: var(--navy);
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.premium-chat .bubble.bot {
+    align-self: flex-start;
+    background: #fdfaf7;
+    border: 1px solid rgba(111, 78, 55, 0.2);
+    color: #4a3b2f;
+    border-bottom-left-radius: 4px;
+}
+
+/* ==========================================
+   QR LIGHTBOX (big, standalone spotlight overlay)
+   ========================================== */
+
+.qr-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 37, 55, 0.85);
+    backdrop-filter: blur(10px);
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.qr-lightbox.active {
+    display: flex;
+}
+
+.qr-lightbox-card {
+    background: linear-gradient(160deg, #ffffff, #fdfaf7);
+    border-radius: 28px;
+    padding: 50px 45px;
+    text-align: center;
+    max-width: 380px;
+    width: 100%;
+    position: relative;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.4);
+    border: 3px solid var(--accent);
+    animation: qrPop 0.4s cubic-bezier(.16,1,.3,1);
+}
+
+@keyframes qrPop {
+    from { opacity: 0; transform: scale(0.85); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.qr-lightbox-close {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #fdfaf7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: var(--navy);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.qr-lightbox-close:hover {
+    background: var(--navy);
+    color: white;
+    transform: rotate(90deg);
+}
+
+.qr-icon-badge {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--navy), var(--coffee));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+    color: white;
+    font-size: 24px;
+}
+
+.qr-lightbox-card h3 {
+    color: var(--navy);
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.qr-lightbox-card p.qr-sub {
+    color: #6f4e37;
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+}
+
+.qr-lightbox-card img {
+    width: 230px;
+    height: 230px;
+    border-radius: 16px;
+    border: 6px solid #fff;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    margin-bottom: 16px;
+}
+
+.qr-lightbox-card .qr-hint {
+    font-size: 0.8rem;
+    color: #8a7566;
+}
+
+@media (max-width: 480px) {
+    .qr-lightbox-card { padding: 40px 25px; }
+    .qr-lightbox-card img { width: 190px; height: 190px; }
+}
