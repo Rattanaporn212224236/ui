@@ -131,8 +131,8 @@ const projectDetails = {
 
         // เงื่อนไข: โปรเจกต์ 1 ต้องมีปุ่ม Figma 2 ปุ่ม (ผู้ใช้งาน / แอดมิน)
         buttons: [
-            { label: "Figma ฝั่งผู้ใช้งาน (Mobile)", icon: "fa-solid fa-mobile-screen-button", link: "#" },
-            { label: "Figma ฝั่งแอดมิน (Web)", icon: "fa-solid fa-display", link: "#" }
+            { label: "Figma ฝั่งผู้ใช้งาน (Mobile)", icon: "fa-solid fa-mobile-screen-button", link: "https://www.figma.com/design/Pz7OwF3DhD46cVw6K4WWcc/Untitled?node-id=0-1&t=xNxg2IRwOtnXRF4y-1" },
+            { label: "Figma ฝั่งแอดมิน (Web)", icon: "fa-solid fa-display", link: "https://www.figma.com/design/Pz7OwF3DhD46cVw6K4WWcc/Untitled?node-id=186-3362&t=xNxg2IRwOtnXRF4y-1" }
         ]
     },
 
